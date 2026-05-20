@@ -12,7 +12,7 @@ This repository provides a unified access method to vehicle data based on VSS (V
 - **Simulation & Testing**: Testing in development environments that simulate vehicle data
 - **Data Broker Integration**: Subscribing to and publishing signals via Yoriito Vehicle API
 
-For detailed API reference, please refer to the [documentation](https://potential-eureka-qj4zqq8.pages.github.io/main/apirefguide/).
+For detailed API reference, please refer to the [documentation](https://docs.yoriito.dev/apirefguide/).
 
 # Getting Started
 
@@ -99,7 +99,7 @@ kill $SERVER_PID
 | `ENABLE_INTEGRATION_TESTS` | OFF | Build integration tests (requires kura-client) |
 | `CODE_COVERAGE` | OFF | Enable coverage reporting (GCC/Clang only) |
 
-API documentation is published on [GitHub Pages](https://stunning-broccoli-l12ygv6.pages.github.io/).
+API documentation is published on [GitHub Pages](https://docs.yoriito.dev/).
 
 # Commit Message Guidelines
 
